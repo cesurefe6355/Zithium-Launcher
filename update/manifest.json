@@ -1,226 +1,226 @@
 {
-    "version":  "5.1.0",
-    "notes":  "Ilk acilista oyun indirme ve kucuk kurulum",
+    "version":  "5.1.1",
+    "notes":  "Indirme devam ettirme duzeltmesi",
     "files":  [
                   {
                       "path":  "game/config/appleskin.json5",
-                      "url":  "files/game/config/appleskin.json5?v=5.1.0",
+                      "url":  "files/game/config/appleskin.json5?v=5.1.1",
                       "sha256":  "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9",
                       "size":  1327
                   },
                   {
                       "path":  "game/config/badoptimizations.txt",
-                      "url":  "files/game/config/badoptimizations.txt?v=5.1.0",
+                      "url":  "files/game/config/badoptimizations.txt?v=5.1.1",
                       "sha256":  "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9",
                       "size":  3458
                   },
                   {
                       "path":  "game/config/c2me.toml",
-                      "url":  "files/game/config/c2me.toml?v=5.1.0",
+                      "url":  "files/game/config/c2me.toml?v=5.1.1",
                       "sha256":  "5c7ba4255b169517f9ed202357a8603a5d2081502d083ddff3995563badbe2ab",
                       "size":  8849
                   },
                   {
                       "path":  "game/config/complexleafculling.json",
-                      "url":  "files/game/config/complexleafculling.json?v=5.1.0",
+                      "url":  "files/game/config/complexleafculling.json?v=5.1.1",
                       "sha256":  "ebd4ae044fb56b8bf3b69649421db7813d1cbde733577d335d5b833a6a9e8348",
                       "size":  201
                   },
                   {
                       "path":  "game/config/distant_mist_memory.json",
-                      "url":  "files/game/config/distant_mist_memory.json?v=5.1.0",
+                      "url":  "files/game/config/distant_mist_memory.json?v=5.1.1",
                       "sha256":  "3931617a7e394c44dbe6830057dbdf0c275d842f032575078437e6311ec86abb",
                       "size":  300
                   },
                   {
                       "path":  "game/config/distant_mist_privacy.json",
-                      "url":  "files/game/config/distant_mist_privacy.json?v=5.1.0",
+                      "url":  "files/game/config/distant_mist_privacy.json?v=5.1.1",
                       "sha256":  "1308459d95997b1c310f61a430adbfc02757328f6f66ea7ed76afb9a824520d7",
                       "size":  97
                   },
                   {
                       "path":  "game/config/dynamic_fps.json",
-                      "url":  "files/game/config/dynamic_fps.json?v=5.1.0",
+                      "url":  "files/game/config/dynamic_fps.json?v=5.1.1",
                       "sha256":  "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
                       "size":  3
                   },
                   {
                       "path":  "game/config/enhanced_bes.properties",
-                      "url":  "files/game/config/enhanced_bes.properties?v=5.1.0",
+                      "url":  "files/game/config/enhanced_bes.properties?v=5.1.1",
                       "sha256":  "e9a1c1f4a5d439868d72ec0dcb85fd2b50d509ecc2282f311370ac67e973c22a",
                       "size":  532
                   },
                   {
                       "path":  "game/config/fabric/indigo-renderer.properties",
-                      "url":  "files/game/config/fabric/indigo-renderer.properties?v=5.1.0",
+                      "url":  "files/game/config/fabric/indigo-renderer.properties?v=5.1.1",
                       "sha256":  "17bab7899e4a7d3c4e3d3a514cf366ec0b0b5ef07cd1b1997ba98d43c10b6e7b",
                       "size":  290
                   },
                   {
                       "path":  "game/config/ferritecore.mixin.properties",
-                      "url":  "files/game/config/ferritecore.mixin.properties?v=5.1.0",
+                      "url":  "files/game/config/ferritecore.mixin.properties?v=5.1.1",
                       "sha256":  "bdd54ad580fc678a117e4f559daaed5ebbe0dde176127ddb95dd2d5e5b4e4818",
                       "size":  1615
                   },
                   {
                       "path":  "game/config/freecam.json5",
-                      "url":  "files/game/config/freecam.json5?v=5.1.0",
+                      "url":  "files/game/config/freecam.json5?v=5.1.1",
                       "sha256":  "442d3c73c8d0c64a2445ef0c31b618db0034a2f452bf15751ec337287f34ef0c",
                       "size":  737
                   },
                   {
                       "path":  "game/config/fzzy_config/keybinds.toml",
-                      "url":  "files/game/config/fzzy_config/keybinds.toml?v=5.1.0",
+                      "url":  "files/game/config/fzzy_config/keybinds.toml?v=5.1.1",
                       "sha256":  "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
                       "size":  6403
                   },
                   {
                       "path":  "game/config/immediatelyfast.json",
-                      "url":  "files/game/config/immediatelyfast.json?v=5.1.0",
+                      "url":  "files/game/config/immediatelyfast.json?v=5.1.1",
                       "sha256":  "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a",
                       "size":  1114
                   },
                   {
                       "path":  "game/config/iris.properties",
-                      "url":  "files/game/config/iris.properties?v=5.1.0",
+                      "url":  "files/game/config/iris.properties?v=5.1.1",
                       "sha256":  "916394625e8227aff57ec71f1ef8c34749498796558945779802b97ac3fe0467",
                       "size":  280
                   },
                   {
                       "path":  "game/config/iris-excluded.json",
-                      "url":  "files/game/config/iris-excluded.json?v=5.1.0",
+                      "url":  "files/game/config/iris-excluded.json?v=5.1.1",
                       "sha256":  "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
                       "size":  31
                   },
                   {
                       "path":  "game/config/modmenu.json",
-                      "url":  "files/game/config/modmenu.json?v=5.1.0",
+                      "url":  "files/game/config/modmenu.json?v=5.1.1",
                       "sha256":  "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b",
                       "size":  840
                   },
                   {
                       "path":  "game/config/moreculling.toml",
-                      "url":  "files/game/config/moreculling.toml?v=5.1.0",
+                      "url":  "files/game/config/moreculling.toml?v=5.1.1",
                       "sha256":  "f01e14a91f4c12c2e59876c9cc2167f4c81da408214af94a9854788b45f98f8b",
                       "size":  537
                   },
                   {
                       "path":  "game/config/MouseTweaks.cfg",
-                      "url":  "files/game/config/MouseTweaks.cfg?v=5.1.0",
+                      "url":  "files/game/config/MouseTweaks.cfg?v=5.1.1",
                       "sha256":  "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
                       "size":  135
                   },
                   {
                       "path":  "game/config/opticore.json",
-                      "url":  "files/game/config/opticore.json?v=5.1.0",
+                      "url":  "files/game/config/opticore.json?v=5.1.1",
                       "sha256":  "e878a71043538f04a4ff687414f7b8aa208356d575d5494f5070cfeca1f802d1",
                       "size":  627
                   },
                   {
                       "path":  "game/config/particle_core_config.toml",
-                      "url":  "files/game/config/particle_core_config.toml?v=5.1.0",
+                      "url":  "files/game/config/particle_core_config.toml?v=5.1.1",
                       "sha256":  "9f78cd6740c669aceea023504efd2e600168af4bb41c2f0b12caa9988384b609",
                       "size":  361
                   },
                   {
                       "path":  "game/config/particle_core_disabled_optimizations_v2.json",
-                      "url":  "files/game/config/particle_core_disabled_optimizations_v2.json?v=5.1.0",
+                      "url":  "files/game/config/particle_core_disabled_optimizations_v2.json?v=5.1.1",
                       "sha256":  "b7bc203723d72ea4be656397987c2994ead752d99677f003a8d2fd077f4a2e2a",
                       "size":  1758
                   },
                   {
                       "path":  "game/config/prizma.json",
-                      "url":  "files/game/config/prizma.json?v=5.1.0",
+                      "url":  "files/game/config/prizma.json?v=5.1.1",
                       "sha256":  "b67248e418627796540db8be7db1d609303c8832d7ed3291a6b3f44560471b4a",
                       "size":  4558
                   },
                   {
                       "path":  "game/config/prizma-common.json",
-                      "url":  "files/game/config/prizma-common.json?v=5.1.0",
+                      "url":  "files/game/config/prizma-common.json?v=5.1.1",
                       "sha256":  "e5371dbc22880140d5bb63a58ba247ac9d8089af88458d3d2f51a94928f9f891",
                       "size":  1706
                   },
                   {
                       "path":  "game/config/scalablelux.properties",
-                      "url":  "files/game/config/scalablelux.properties?v=5.1.0",
+                      "url":  "files/game/config/scalablelux.properties?v=5.1.1",
                       "sha256":  "0d87946ab4c1394124e191ab4076b68af0734b84d1315403a1508ca5b3a18bfc",
                       "size":  84
                   },
                   {
                       "path":  "game/config/showthelyrics.json",
-                      "url":  "files/game/config/showthelyrics.json?v=5.1.0",
+                      "url":  "files/game/config/showthelyrics.json?v=5.1.1",
                       "sha256":  "26fbef9adbc040df241e587efae2958cd96c3d838c3612ae51d468b8422217f0",
                       "size":  2773
                   },
                   {
                       "path":  "game/config/sodium-fingerprint.json",
-                      "url":  "files/game/config/sodium-fingerprint.json?v=5.1.0",
+                      "url":  "files/game/config/sodium-fingerprint.json?v=5.1.1",
                       "sha256":  "02ec8a9a2e0b710a8d819169a9ea3cb644c590f9003e0f922740b9c9e2f8ef1f",
                       "size":  427
                   },
                   {
                       "path":  "game/config/sodium-options.json",
-                      "url":  "files/game/config/sodium-options.json?v=5.1.0",
+                      "url":  "files/game/config/sodium-options.json?v=5.1.1",
                       "sha256":  "1587de120312e76d9d5a314209b10018d0c4b520fca86a733a7635679cd25ed9",
                       "size":  758
                   },
                   {
                       "path":  "game/config/yacl.json5",
-                      "url":  "files/game/config/yacl.json5?v=5.1.0",
+                      "url":  "files/game/config/yacl.json5?v=5.1.1",
                       "sha256":  "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e",
                       "size":  250
                   },
                   {
                       "path":  "game/mods/anti-prizma.jar",
-                      "url":  "files/game/mods/anti-prizma.jar?v=5.1.0",
+                      "url":  "files/game/mods/anti-prizma.jar?v=5.1.1",
                       "sha256":  "6056284989d42d4cb1f566c01cea173a3d7044619fd4942c27950ee1de4c0dde",
                       "size":  3840
                   },
                   {
                       "path":  "game/mods/appleskin.jar",
-                      "url":  "files/game/mods/appleskin.jar?v=5.1.0",
+                      "url":  "files/game/mods/appleskin.jar?v=5.1.1",
                       "sha256":  "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
                       "size":  1082585
                   },
                   {
                       "path":  "game/mods/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
-                      "url":  "files/game/mods/iris-fabric-1.8.14-beta.1%252Bmc1.21.1.jar?v=5.1.0",
+                      "url":  "files/game/mods/iris-fabric-1.8.14-beta.1%252Bmc1.21.1.jar?v=5.1.1",
                       "sha256":  "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
                       "size":  2791343
                   },
                   {
                       "path":  "game/mods/MouseTweaks-fabric-mc1.21-2.26.jar",
-                      "url":  "files/game/mods/MouseTweaks-fabric-mc1.21-2.26.jar?v=5.1.0",
+                      "url":  "files/game/mods/MouseTweaks-fabric-mc1.21-2.26.jar?v=5.1.1",
                       "sha256":  "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
                       "size":  75984
                   },
                   {
                       "path":  "game/mods/placeholder-api-2.4.2+1.21.jar",
-                      "url":  "files/game/mods/placeholder-api-2.4.2%2B1.21.jar?v=5.1.0",
+                      "url":  "files/game/mods/placeholder-api-2.4.2%2B1.21.jar?v=5.1.1",
                       "sha256":  "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
                       "size":  232325
                   },
                   {
                       "path":  "game/mods/prizma-1.0.0.jar",
-                      "url":  "files/game/mods/prizma-1.0.0.jar?v=5.1.0",
+                      "url":  "files/game/mods/prizma-1.0.0.jar?v=5.1.1",
                       "sha256":  "1e6a4d5b819316fd97fad5a9a549d89ead52b2a7f2c124a411d0b519a7d6a7e4",
                       "size":  1528213
                   },
                   {
                       "path":  "game/mods/showthelyrics-2.1.4-1.21.1.jar",
-                      "url":  "files/game/mods/showthelyrics-2.1.4-1.21.1.jar?v=5.1.0",
+                      "url":  "files/game/mods/showthelyrics-2.1.4-1.21.1.jar?v=5.1.1",
                       "sha256":  "fc24fd910ae0404d090093d03bf9713934dec3fb3d34c46789b86b27cdd6bd1e",
                       "size":  2388823
                   },
                   {
                       "path":  "game/mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
-                      "url":  "files/game/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar?v=5.1.0",
+                      "url":  "files/game/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar?v=5.1.1",
                       "sha256":  "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
                       "size":  1131265
                   },
                   {
                       "path":  "game/mods/zithium.jar",
-                      "url":  "files/game/mods/zithium.jar?v=5.1.0",
+                      "url":  "files/game/mods/zithium.jar?v=5.1.1",
                       "sha256":  "0fc6f4dba6b2bf07c664b43c5fdc18a7165d6e04e1c96485fef4c0babd2c1042",
                       "size":  21144235
                   }
@@ -229,9 +229,9 @@
 
                ],
     "launcher":  {
-                     "version":  "5.1.0.0",
+                     "version":  "5.1.1.0",
                      "url":  "files/launcher/ZithiumLauncher.exe",
-                     "sha256":  "31c2c8cc9074b38da9465677c0b985e0d6b489b65922cd8e47d29213071c5d03",
-                     "size":  1067008
+                     "sha256":  "18a536bfb89cbbc6106f64804c67d09e6c0c714879bcc2a4512d057517caed84",
+                     "size":  1065984
                  }
 }
