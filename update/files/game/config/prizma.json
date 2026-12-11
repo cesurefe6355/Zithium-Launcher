@@ -1,0 +1,212 @@
+{
+  "sky": {
+    "enabled": false,
+    "preset": "Gün Batımı",
+    "top": -15068090,
+    "mid": -9748576,
+    "horizon": -30107,
+    "bottom": -15462613,
+    "midPos": 0.3,
+    "followDayCycle": true,
+    "rainbow": true,
+    "rainbowSpeed": 0.15,
+    "stars": false,
+    "starDensity": 0.55,
+    "starColor": -1,
+    "twinkle": true,
+    "starsInDay": false,
+    "sunMoon": true,
+    "aurora": false,
+    "auroraA": -12779596,
+    "auroraB": -7709441,
+    "auroraIntensity": 0.7,
+    "fogMatch": true,
+    "musicReactive": false,
+    "reactStrength": 1.0,
+    "weatherFx": false,
+    "shapes": []
+  },
+  "lyrics": {
+    "enabled": false,
+    "mode": "FOLLOW",
+    "distance": 7.0,
+    "height": 1.2,
+    "scale": 1.0,
+    "colorA": -1,
+    "colorB": -4809473,
+    "sungColor": -8587777,
+    "karaoke": true,
+    "gradient": true,
+    "outline": false,
+    "shadow": true,
+    "modernFont": true,
+    "showNext": true,
+    "showPrev": true,
+    "throughWalls": true,
+    "animate": true,
+    "offsetMs": 0,
+    "hudY": 0.72,
+    "pinX": 0.0,
+    "pinY": 0.0,
+    "pinZ": 0.0,
+    "pinYaw": 0.0,
+    "hasPin": false
+  },
+  "music": {
+    "enabled": false,
+    "hud": false,
+    "corner": "TOP_LEFT",
+    "hudScale": 1.0,
+    "showCover": false,
+    "notify": false
+  },
+  "items": {
+    "physics": false,
+    "tumble": true,
+    "smartTool": false,
+    "smartToolReturn": true,
+    "chestButtons": true
+  },
+  "morph": {
+    "soulAnimation": true,
+    "hideArm": true,
+    "abilityHud": true,
+    "wheel": [
+      "minecraft:enderman",
+      "minecraft:vex",
+      "minecraft:ravager",
+      "minecraft:phantom",
+      "minecraft:warden",
+      "minecraft:skeleton_horse",
+      "minecraft:dolphin",
+      "minecraft:blaze"
+    ]
+  },
+  "visual": {
+    "shader": false,
+    "saturation": 1.15,
+    "contrast": 1.06,
+    "vignette": 0.35,
+    "bloom": 0.3,
+    "warmth": 0.15,
+    "mobVision": false,
+    "visionStrength": 1.0,
+    "inspect": false,
+    "itemSway": false,
+    "swayAmount": 1.0,
+    "morphFx": false,
+    "camFov": true,
+    "fovAmount": 1.0,
+    "camShake": true,
+    "fallWind": true,
+    "waterGlint": false,
+    "lavaHeat": false,
+    "dynamicLight": false,
+    "lightHalos": false,
+    "haloStrength": 1.0,
+    "shootingStars": false
+  },
+  "combat": {
+    "healthBars": true,
+    "barsAlways": false,
+    "damageNumbers": true,
+    "blood": false,
+    "range": 24.0
+  },
+  "perf": {
+    "morphPreviews": false,
+    "itemLod": true,
+    "lightSky": true,
+    "disguiseLod": true
+  },
+  "nav": {
+    "minimap": false,
+    "minimapSize": 1.0,
+    "minimapMobs": true,
+    "minimapRotate": false,
+    "hideMeOnMap": true,
+    "deathMarker": true,
+    "deaths": {},
+    "trail": false,
+    "trailCavesOnly": true,
+    "waypoints": {
+      "mp:prizma": [
+        {
+          "name": "Köyl",
+          "dim": "minecraft:overworld",
+          "x": 1321.5,
+          "y": -64.0,
+          "z": 13.5,
+          "color": -14494738,
+          "visible": true
+        },
+        {
+          "name": "Magara",
+          "dim": "minecraft:overworld",
+          "x": 787.5,
+          "y": 64.0,
+          "z": -430.5,
+          "color": -13315175,
+          "visible": true
+        },
+        {
+          "name": "köycük",
+          "dim": "minecraft:overworld",
+          "x": 1340.5,
+          "y": 64.0,
+          "z": 12.5,
+          "color": -7643914,
+          "visible": true
+        },
+        {
+          "name": "maden 1",
+          "dim": "minecraft:overworld",
+          "x": 656.5,
+          "y": -8.0,
+          "z": -30.5,
+          "color": -495247,
+          "visible": true
+        },
+        {
+          "name": "KÖY MUHAREBESİ",
+          "dim": "minecraft:overworld",
+          "x": 245.5,
+          "y": 65.0,
+          "z": 3088.5,
+          "color": -495247,
+          "visible": true
+        },
+        {
+          "name": "kiraz agaclari",
+          "dim": "minecraft:overworld",
+          "x": 384.5,
+          "y": 64.0,
+          "z": -87.5,
+          "color": -757066,
+          "visible": true
+        },
+        {
+          "name": "iskelet",
+          "dim": "minecraft:the_nether",
+          "x": -499.9134123477972,
+          "y": 62.51135604780125,
+          "z": -35.00036710095,
+          "color": -1,
+          "visible": true
+        }
+      ],
+      "sp:Yeni Dünya": []
+    },
+    "waypointBeams": true,
+    "leakCleaned": true,
+    "lockIconScale": 1.0,
+    "forcedRoute": -1,
+    "lastRoute": 0
+  },
+  "seasons": {
+    "enabled": true,
+    "mode": "GAME",
+    "length": 8,
+    "particles": false
+  }
+}
